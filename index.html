@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kunja, Will You Be My Valentine?</title>
+    <meta name="description" content="A special Valentine's message for Gayathri from Naaranga">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="video-background" aria-hidden="true">
+        <video class="bg-video" autoplay muted loop playsinline preload="auto">
+            <source src="media/13946113_1920_1080_25fps.mp4" type="video/mp4" media="(orientation: landscape)">
+            <source src="media/12209891_1080_1920_60fps.mp4" type="video/mp4" media="(orientation: portrait)">
+        </video>
+    </div>
+    <audio id="bgMusic" src="media/Rod_Truss_-_Until_I_Found_You_Instrumental_Guitar_Cover_(mp3.pm).mp3" loop preload="auto"></audio>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Page 1: Proposal Screen -->
+    <section class="page proposal-page active" id="proposalPage">
+        <div class="content-wrapper">
+            <div class="emoji-header">
+                <img src="media/orange-cat-orange.gif" alt="" aria-hidden="true" decoding="async">
+                <img src="media/heart.gif" alt="" aria-hidden="true" decoding="async">
+                <img src="media/groupgreeting-groupgreeting-stickers.gif" alt="" aria-hidden="true" decoding="async">
+            </div>
+            
+            <h1 class="main-headline">
+                Kunja, will you be my Valentine?
+            </h1>
+            
+            <p class="sub-text">
+                From your <span class="highlight">Naaranga</span>
+                <img class="inline-gif" src="media/orange-cat-orange.gif" alt="" aria-hidden="true" decoding="async"><br>
+                — with love, chocolates, and mischief
+            </p>
+            
+            <div class="button-container">
+                <button class="btn btn-yes" id="yesBtn">
+                    <span class="btn-text">YES</span>
+                    <span class="btn-emoji">
+                        <img src="media/heart.gif" alt="" aria-hidden="true" decoding="async">
+                    </span>
+                </button>
+                
+                <button class="btn btn-no" id="noBtn">
+                    <span class="btn-text">NO</span>
+                    <span class="btn-emoji">
+                        <img src="media/tkthao219-bubududu.gif" alt="" aria-hidden="true" decoding="async">
+                    </span>
+                </button>
+            </div>
+            
+            <p class="hint-text" id="hintText"></p>
+        </div>
+        
+        <div class="batman-catwoman">
+            <img src="media/kissing-each-other-catwoman.gif" alt="" aria-hidden="true" decoding="async">
+        </div>
+    </section>
+
+    <!-- Page 2: Location Selection -->
+    <section class="page location-page" id="locationPage">
+        <div class="content-wrapper">
+            <div class="success-animation" id="successAnimation">
+                <div class="heart-burst">
+                    <img src="media/heart.gif" alt="" aria-hidden="true" decoding="async">
+                </div>
+            </div>
+            
+            <h2 class="location-headline">
+                Okay shuttumani… <br>where shall we go?
+                <img class="inline-gif" src="media/heart.gif" alt="" aria-hidden="true" decoding="async">
+            </h2>
+            
+            <p class="location-subtext">
+                Pick our Valentine adventure!
+                <img class="inline-gif" src="media/orange-cat-orange.gif" alt="" aria-hidden="true" decoding="async">
+                <img class="inline-gif" src="media/heart.gif" alt="" aria-hidden="true" decoding="async">
+            </p>
+            
+            <div class="location-grid">
+                <button class="location-card" data-location="Ponnani">
+                    <span class="location-icon">
+                        <img src="media/orange-cat-orange.gif" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    </span>
+                    <span class="location-name">Ponnani</span>
+                    <span class="location-vibe">Beach vibes</span>
+                </button>
+                
+                <button class="location-card" data-location="Edappal">
+                    <span class="location-icon">
+                        <img src="media/peach-and-goma-peach.webp" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    </span>
+                    <span class="location-name">Edappal</span>
+                    <span class="location-vibe">Cozy date</span>
+                </button>
+                
+                <button class="location-card" data-location="Thrissur">
+                    <span class="location-icon">
+                        <img src="media/quby-batman.webp" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    </span>
+                    <span class="location-name">Thrissur</span>
+                    <span class="location-vibe">Culture trip</span>
+                </button>
+                
+                <button class="location-card" data-location="Tirur">
+                    <span class="location-icon">
+                        <img src="media/groupgreeting-groupgreeting-stickers.gif" alt="" aria-hidden="true" decoding="async" loading="lazy">
+                    </span>
+                    <span class="location-name">Tirur</span>
+                    <span class="location-vibe">Food hunt</span>
+                </button>
+            </div>
+            
+            <p class="footer-text">
+                Your Naaranga is waiting
+                <img class="inline-gif" src="media/orange-cat-orange.gif" alt="" aria-hidden="true" decoding="async">
+                <img class="inline-gif" src="media/heart.gif" alt="" aria-hidden="true" decoding="async">
+            </p>
+        </div>
+    </section>
+
+    <!-- Confirmation Modal -->
+    <div class="modal" id="confirmModal">
+        <div class="modal-content">
+            <div class="modal-emoji">
+                <img src="media/heart.gif" alt="" aria-hidden="true" decoding="async">
+                <img src="media/orange-cat-orange.gif" alt="" aria-hidden="true" decoding="async">
+            </div>
+            <h3 class="modal-title">Perfect choice!</h3>
+            <p class="modal-text" id="modalText"></p>
+            <button class="btn btn-yes modal-btn" id="sendWhatsApp">
+                Send to WhatsApp
+                <img class="inline-gif" src="media/heart.gif" alt="" aria-hidden="true" decoding="async">
+            </button>
+            <button class="btn btn-secondary modal-close" id="closeModal">
+                Maybe later
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
